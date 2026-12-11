@@ -47,7 +47,7 @@ This is an independent learning project using a public sample dataset. It is not
 ## Files
 
 - `Uber_Ride_Analytics_Dashboard.pbix`: the report
-- `images/`: screenshots
+- `images/`: imagesdashboard-overview.png
 - `Uber_Ride_Analytics_Dashboard.pdf`: exported pages (optional)
 
 ## About me
