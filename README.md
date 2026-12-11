@@ -2,7 +2,7 @@
 
 An interactive Power BI dashboard that analyzes ride bookings: completed vs cancelled vs incomplete rides, revenue and distance by vehicle type, monthly and quarterly trends, top pickup and drop locations, and customer and driver ratings. A vehicle-type icon slicer filters the whole page.
 
-https://github.com/shiri152-commits/Uber-Ride-Analytics-Dashboard-Power-BI-/blob/main/imagesdashboard-overview.png
+[imagesdashboard-overview.png](https://github.com/shiri152-commits/Uber-Ride-Analytics-Dashboard-Power-BI-/blob/main/imagesdashboard-overview.png)
 
 ## What it shows
 
